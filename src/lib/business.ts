@@ -5,7 +5,7 @@ import type { Business, Family, SectionId } from "./types";
 export const FAMILIES: Family[] = ["appointment", "menu", "portfolio", "emergency"];
 
 export function getSlug() {
-  return process.env.BUSINESS || "sample-gym";
+  return process.env.BUSINESS || "sample-salon";
 }
 
 export function getBusiness(): Business {
