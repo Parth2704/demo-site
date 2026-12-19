@@ -1,0 +1,46 @@
+{
+  "family": "portfolio",
+  "name": "Studio Verve Interiors",
+  "category": "Interior design studio",
+  "tagline": "Homes designed around how you actually live",
+  "description": "Residential and small commercial interiors, from concept to handover. Fixed quotes, clear timelines and one point of contact.",
+  "phone": "98000 00003",
+  "demo": { "enabled": true, "by": "Your Name" },
+  "theme": { "preset": "slate", "font": "serif" },
+  "address": { "line": "Office 12, Design Hub, Ring Road", "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+  "hours": [{ "days": "Monday to Saturday", "time": "10:00 AM to 7:00 PM" }],
+  "social": { "instagram": "https://instagram.com/" },
+  "hero": { "headline": "Interiors that fit your life, not a catalogue", "primaryCta": { "type": "whatsapp", "label": "Get a free quote" } },
+  "stats": [{ "value": "150+", "label": "Homes completed" }, { "value": "10 years", "label": "In practice" }, { "value": "45 days", "label": "Typical 2 BHK timeline" }],
+  "services": [
+    { "name": "Full home interiors", "description": "Layout, furniture, lighting, finishes and styling.", "price": "from ₹1,100 per sq ft" },
+    { "name": "Modular kitchens", "description": "Designed for your cooking habits, with warranty-backed hardware." },
+    { "name": "Wardrobes and storage", "description": "Custom units that use every inch." },
+    { "name": "Shops and offices", "description": "Small commercial spaces, fitted out on a tight schedule." }
+  ],
+  "packages": [
+    { "name": "Design only", "price": "₹120 per sq ft", "features": ["Concept and 3D views", "Working drawings", "Material schedule"] },
+    { "name": "Design and build", "price": "₹1,100 per sq ft", "highlight": true, "features": ["Everything in Design only", "Execution and site supervision", "Handover with 1-year support"] }
+  ],
+  "process": [
+    { "title": "Free site visit", "text": "We measure, listen and note what you need." },
+    { "title": "Concept and quote", "text": "Layouts, 3D views and a fixed quote." },
+    { "title": "Build", "text": "Our team executes with weekly photo updates." },
+    { "title": "Handover", "text": "Final checks, styling and one year of support." }
+  ],
+  "gallery": [
+    { "alt": "Living room, 3 BHK" }, { "alt": "Modular kitchen" }, { "alt": "Master bedroom" },
+    { "alt": "Home office" }, { "alt": "Boutique fit-out" }, { "alt": "Kids room" }
+  ],
+  "reviews": [
+    { "name": "The Malhotra family", "text": "They finished two days early and the quote never changed.", "source": "Google" },
+    { "name": "Dr. Iyer", "text": "Our clinic interior was ready in five weeks. Clean work and great detailing.", "source": "Google" },
+    { "name": "Pooja & Sameer", "text": "The kitchen is the best part of our new home. Thoughtful storage everywhere.", "source": "Google" }
+  ],
+  "about": { "text": ["We are a small team of designers and site engineers. You deal with the same person from first visit to handover.", "We believe in fixed quotes and honest timelines, and we show you progress photos every week."] },
+  "faq": [
+    { "q": "Do you give a fixed quote?", "a": "Yes. After the site visit and design approval you get an itemised quote that does not change unless you change the scope." },
+    { "q": "How long does a 2 BHK take?", "a": "Typically 45 to 60 days after design approval." }
+  ],
+  "form": { "optionLabel": "Project type", "options": ["Full home", "Kitchen", "Wardrobes", "Shop or office", "Not sure yet"] }
+}

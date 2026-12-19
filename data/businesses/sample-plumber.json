@@ -1,0 +1,40 @@
+{
+  "family": "emergency",
+  "name": "QuickFix Home Services",
+  "category": "Plumbing and electrical repairs",
+  "tagline": "Leak, short circuit or blocked drain? We come to you",
+  "description": "Plumbers and electricians for homes and small offices. Upfront price before we start, work guaranteed.",
+  "phone": "98000 00004",
+  "demo": { "enabled": true, "by": "Your Name" },
+  "theme": { "preset": "orange", "font": "condensed" },
+  "address": { "line": "Near City Bus Stand, Station Road", "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+  "hours": [{ "days": "Every day", "time": "7:00 AM to 10:00 PM" }, { "days": "Emergencies", "time": "Call anytime" }],
+  "hero": { "headline": "Repairs done today, priced before we start", "badges": ["Upfront price", "30-day work guarantee", "ID-verified technicians"] },
+  "rating": { "value": 4.8, "count": 96, "source": "Google" },
+  "services": [
+    { "name": "Leaking taps and pipes", "description": "Repair or replacement, including concealed leaks.", "price": "from ₹249" },
+    { "name": "Blocked drains", "description": "Kitchen, bathroom and toilet drains cleared.", "price": "from ₹399" },
+    { "name": "Water tank and motor", "description": "Installation, repair and cleaning.", "price": "from ₹499" },
+    { "name": "Switches and wiring", "description": "Fault finding, rewiring and new points.", "price": "from ₹199" },
+    { "name": "Fans, lights and inverters", "description": "Fitting, repair and replacement.", "price": "from ₹199" },
+    { "name": "Bathroom fittings", "description": "Geysers, showers, basins and flush tanks.", "price": "from ₹349" }
+  ],
+  "areas": ["Civil Lines", "Vaishali Nagar", "Malviya Nagar", "C-Scheme", "Mansarovar", "Tonk Road"],
+  "process": [
+    { "title": "Call or message us", "text": "Tell us the problem and your area." },
+    { "title": "We confirm the price", "text": "You get an estimate before anyone starts work." },
+    { "title": "Technician visits", "text": "Usually the same day, with tools and common parts." },
+    { "title": "Fix and pay", "text": "Pay after the job is done, by UPI or cash." }
+  ],
+  "reviews": [
+    { "name": "Mrs. Gupta", "text": "Pipe burst on a Sunday morning. They were here in an hour and fixed it cleanly.", "source": "Google" },
+    { "name": "Sandeep R.", "text": "Price quoted on the phone was the price I paid. No surprises.", "source": "Google" },
+    { "name": "Farhan A.", "text": "Fixed our wiring fault in an hour. Polite and tidy.", "source": "Google" }
+  ],
+  "faq": [
+    { "q": "Do you charge a visit fee?", "a": "The visit fee is adjusted in the final bill if you go ahead with the repair." },
+    { "q": "Do you work on Sundays?", "a": "Yes, we work every day from 7 AM to 10 PM." },
+    { "q": "Is the work guaranteed?", "a": "Yes, 30 days on workmanship. Parts carry the manufacturer's warranty." }
+  ],
+  "form": { "optionLabel": "What needs fixing" }
+}

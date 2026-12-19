@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { font-family: var(--font-body); }
+
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: var(--heading-weight, 600);
+  text-transform: var(--heading-transform, none);
+  letter-spacing: var(--heading-tracking, -0.015em);
+}
+
+:focus-visible { outline: 2px solid rgb(var(--c-brand)); outline-offset: 3px; }
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }

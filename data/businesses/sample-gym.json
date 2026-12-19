@@ -1,0 +1,53 @@
+{
+  "family": "appointment",
+  "name": "IronWorks Fitness",
+  "category": "Gym and training studio",
+  "tagline": "Strength, cardio and coaching without the crowd",
+  "description": "A well-equipped neighbourhood gym with certified trainers, small batches and flexible monthly plans. Try a free session first.",
+  "phone": "98000 00001",
+  "demo": { "enabled": true, "by": "Your Name" },
+  "theme": { "preset": "ink", "font": "condensed" },
+  "address": { "line": "1st Floor, City Square, Link Road", "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+  "hours": [
+    { "days": "Monday to Saturday", "time": "5:30 AM to 10:30 PM" },
+    { "days": "Sunday", "time": "7:00 AM to 12:00 PM" }
+  ],
+  "social": { "instagram": "https://instagram.com/" },
+  "hero": {
+    "headline": "Train hard. Get coached. Stay consistent.",
+    "primaryCta": { "type": "whatsapp", "label": "Book a free trial", "message": "Hi IronWorks Fitness, I'd like to book a free trial session." },
+    "badges": ["Free trial session", "Certified trainers", "Ladies' batch available"]
+  },
+  "rating": { "value": 4.6, "count": 214, "source": "Google" },
+  "stats": [
+    { "value": "6,000 sq ft", "label": "Training floor" },
+    { "value": "12", "label": "Certified coaches" },
+    { "value": "5:30 AM", "label": "First batch" }
+  ],
+  "services": [
+    { "name": "Strength and muscle training", "description": "Free weights, racks and machines with a coach on the floor." },
+    { "name": "Weight loss programme", "description": "Training plus a simple diet plan, with monthly check-ins." },
+    { "name": "Personal training", "description": "One-on-one coaching built around your goal." },
+    { "name": "Group classes", "description": "Zumba, HIIT and yoga in small batches." }
+  ],
+  "packages": [
+    { "name": "Monthly", "price": "₹1,800", "period": "per month", "features": ["Full gym access", "Locker and shower", "Workout plan"] },
+    { "name": "Quarterly", "price": "₹4,500", "period": "for 3 months", "highlight": true, "features": ["Everything in Monthly", "Body composition check", "Group classes included"] },
+    { "name": "Annual", "price": "₹14,999", "period": "per year", "features": ["Everything in Quarterly", "2 personal sessions", "Freeze option for 30 days"] }
+  ],
+  "team": [
+    { "name": "Rohit Singh", "role": "Head coach", "bio": "Strength and conditioning." },
+    { "name": "Pooja Mehta", "role": "Group fitness", "bio": "Zumba, HIIT and yoga." }
+  ],
+  "gallery": [{ "alt": "Free weights area" }, { "alt": "Cardio zone" }, { "alt": "Group class" }, { "alt": "Training session" }],
+  "reviews": [
+    { "name": "Arjun T.", "text": "Coaches actually correct your form. Never overcrowded, even in the evening.", "source": "Google" },
+    { "name": "Sneha P.", "text": "The ladies' batch is comfortable and the trainers are supportive.", "source": "Google" },
+    { "name": "Vikram J.", "text": "Lost 9 kg in four months with their plan. Fair pricing too.", "source": "Google" }
+  ],
+  "faq": [
+    { "q": "Is there a trial?", "a": "Yes, your first session is free. Message us on WhatsApp to book." },
+    { "q": "Can I freeze my membership?", "a": "Annual members can freeze for up to 30 days." }
+  ],
+  "form": { "optionLabel": "I am interested in", "options": ["Free trial", "Monthly plan", "Quarterly plan", "Annual plan", "Personal training"] }
+}

@@ -1,0 +1,61 @@
+{
+  "family": "appointment",
+  "name": "Glow & Grace Beauty Studio",
+  "category": "Unisex salon",
+  "tagline": "Hair, skin and bridal care by stylists who listen first",
+  "description": "A calm neighbourhood salon for haircuts, colour, facials and bridal makeup. Walk in, or book a slot on WhatsApp.",
+  "phone": "98000 00000",
+  "whatsapp": "9800000000",
+  "email": "hello@example.com",
+  "demo": { "enabled": true, "by": "Your Name" },
+  "theme": { "preset": "rose", "font": "serif" },
+  "address": { "line": "Shop 4, Sunrise Plaza, Main Road", "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+  "hours": [
+    { "days": "Monday to Saturday", "time": "10:00 AM to 8:00 PM" },
+    { "days": "Sunday", "time": "By appointment" }
+  ],
+  "social": { "instagram": "https://instagram.com/", "google": "https://maps.google.com/" },
+  "hero": { "badges": ["Hygiene-first tools and towels", "Branded products only"] },
+  "rating": { "value": 4.7, "count": 128, "source": "Google" },
+  "stats": [
+    { "value": "8 years", "label": "Serving the neighbourhood" },
+    { "value": "5,000+", "label": "Happy clients" }
+  ],
+  "services": [
+    { "name": "Haircut and styling", "description": "Consultation, wash, cut and blow dry.", "price": "from ₹399", "duration": "45 minutes" },
+    { "name": "Hair colour", "description": "Global colour, highlights and root touch-ups.", "price": "from ₹1,499", "duration": "2 hours" },
+    { "name": "Signature facial", "description": "Deep cleanse, exfoliation and massage for glowing skin.", "price": "from ₹799", "duration": "60 minutes" },
+    { "name": "Bridal makeup", "description": "Trial session plus wedding-day makeup and hair.", "price": "from ₹12,000", "duration": "Half day" },
+    { "name": "Manicure and pedicure", "description": "Clean-up, scrub, massage and polish.", "price": "from ₹699", "duration": "75 minutes" }
+  ],
+  "packages": [
+    { "name": "Glow Starter", "price": "₹1,299", "features": ["Haircut", "Cleanup facial", "Head massage"] },
+    { "name": "Bridal Prep", "price": "₹6,999", "highlight": true, "features": ["Skin and hair prep over 3 visits", "Manicure and pedicure", "Free trial makeup"] },
+    { "name": "Monthly Care", "price": "₹1,999", "period": "per month", "features": ["Facial", "Haircut or trim", "Priority booking"] }
+  ],
+  "team": [
+    { "name": "Meera Sharma", "role": "Founder and senior stylist", "bio": "Cuts, colour and bridal looks." },
+    { "name": "Riya Kapoor", "role": "Skin specialist", "bio": "Facials and skin treatments." },
+    { "name": "Aman Verma", "role": "Men's grooming", "bio": "Cuts, beard styling and colour." }
+  ],
+  "gallery": [
+    { "alt": "Bridal makeup" }, { "alt": "Hair colour" }, { "alt": "Salon interior" },
+    { "alt": "Nail art" }, { "alt": "Hair styling" }, { "alt": "Facial room" }
+  ],
+  "reviews": [
+    { "name": "Priya S.", "text": "Best haircut I've had in years. They actually listened to what I wanted.", "source": "Google" },
+    { "name": "Neha R.", "text": "Booked bridal makeup for my sister. On time, calm and the result was beautiful.", "source": "Google" },
+    { "name": "Karan M.", "text": "Clean place, fair prices, and easy to book on WhatsApp.", "source": "Google" }
+  ],
+  "about": {
+    "text": [
+      "We started Glow & Grace to make a salon feel relaxed, not rushed. Every visit begins with a short chat about what you want and what suits you.",
+      "We use branded products, sterilise tools after every client and keep prices clear before we start."
+    ]
+  },
+  "faq": [
+    { "q": "Do I need an appointment?", "a": "Walk-ins are welcome, but booking on WhatsApp saves you waiting." },
+    { "q": "How early should I book bridal makeup?", "a": "Ideally 3 to 4 weeks before the wedding so we can do a trial." },
+    { "q": "Which payment methods do you accept?", "a": "UPI, cards and cash." }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "family": "menu",
+  "name": "Brew & Crumb Café",
+  "category": "Café and bakery",
+  "tagline": "Slow coffee, fresh bakes and a corner table for you",
+  "description": "Single-origin coffee, bakes made every morning and an all-day brunch menu. Dine in, take away or order on WhatsApp.",
+  "phone": "98000 00002",
+  "demo": { "enabled": true, "by": "Your Name" },
+  "theme": { "preset": "espresso", "font": "serif" },
+  "address": { "line": "Ground Floor, Green Court, Park Street", "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+  "hours": [{ "days": "Every day", "time": "8:00 AM to 11:00 PM" }],
+  "social": { "instagram": "https://instagram.com/" },
+  "hero": { "headline": "Good coffee deserves a slow morning", "badges": ["Pure veg kitchen", "Free Wi-Fi"] },
+  "rating": { "value": 4.5, "count": 342, "source": "Google" },
+  "menu": [
+    {
+      "category": "Coffee",
+      "items": [
+        { "name": "Filter coffee", "description": "South Indian style, strong and frothy.", "price": "₹90", "veg": true },
+        { "name": "Cappuccino", "price": "₹150", "veg": true },
+        { "name": "Cold brew", "description": "Steeped for 16 hours.", "price": "₹190", "veg": true },
+        { "name": "Hazelnut latte", "price": "₹180", "veg": true }
+      ]
+    },
+    {
+      "category": "From the oven",
+      "note": "Baked fresh every morning. Sold out is sold out.",
+      "items": [
+        { "name": "Butter croissant", "price": "₹120", "veg": true },
+        { "name": "Blueberry muffin", "price": "₹110", "veg": true },
+        { "name": "Chocolate brownie", "description": "Warm, with a scoop of vanilla on request.", "price": "₹140", "veg": true },
+        { "name": "Sourdough loaf", "price": "₹220", "veg": true }
+      ]
+    },
+    {
+      "category": "Brunch",
+      "items": [
+        { "name": "Avocado toast", "description": "Sourdough, avocado, chilli flakes and a poached egg.", "price": "₹290", "veg": false },
+        { "name": "Paneer tikka sandwich", "price": "₹240", "veg": true },
+        { "name": "Pesto penne", "price": "₹320", "veg": true },
+        { "name": "Pancake stack", "description": "Maple syrup and seasonal fruit.", "price": "₹260", "veg": true }
+      ]
+    }
+  ],
+  "gallery": [{ "alt": "Latte art" }, { "alt": "Fresh croissants" }, { "alt": "Window seating" }, { "alt": "Brunch plate" }, { "alt": "Cake counter" }, { "alt": "Cold brew" }],
+  "about": {
+    "text": [
+      "Brew & Crumb started with one espresso machine and a love for slow mornings. We roast with small farms in mind and bake everything in-house.",
+      "Come for the coffee, stay for the corner table. We host small birthdays and book clubs too."
+    ]
+  },
+  "stats": [{ "value": "2019", "label": "Open since" }, { "value": "40", "label": "Seats" }],
+  "reviews": [
+    { "name": "Ananya K.", "text": "The cold brew and croissant combination is hard to beat. Lovely quiet seating.", "source": "Google" },
+    { "name": "Rahul D.", "text": "Great place to work for a few hours. Wi-Fi is fast and staff are friendly.", "source": "Google" },
+    { "name": "Simran B.", "text": "Ordered a birthday cake on WhatsApp. Delivered fresh and on time.", "source": "Google" }
+  ]
+}
